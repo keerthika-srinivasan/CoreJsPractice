@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>Variables in JavaScript</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 20px;
+            }
+            h1 {
+                color: #333;
+            }
+            p {
+                line-height: 1.6;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Understanding Variables in JavaScript</h1>
+        <p>In JavaScript, variables are used to store data values. They can be declared using the keywords <code>var</code>, <code>let</code>, or <code>const</code>. Each keyword has its own scope and usage:</p>
+        <ul>
+            <li><strong>var</strong>: Declares a variable that is function-scoped or globally scoped. It can be re-declared and updated.</li>
+            <li><strong>let</strong>: Declares a block-scoped variable that can be updated but not re-declared in the same scope.</li>
+            <li><strong>const</strong>: Declares a block-scoped variable that cannot be updated or re-declared.</li>
+        </ul>
+        <p>Here are some examples of how to declare and use variables:</p>
+        <button id="variable-example">Press Me</button>
+        <h3 id="Count_Press"></h3>
+        </body>
+       
+//Using Variable-Variable is like a container to store data.Let start with some examples
+<script>
+    const buttonA=document.getElementById("variable-example");
+    const headingA=document.getElementById("Count_Press");
+    let count =1;
+    buttonA.onclick=function(){
+        headingA.innerHTML="You have pressed the button "+count+" times";
+        count++;
+    }
+</script>
+</html>
